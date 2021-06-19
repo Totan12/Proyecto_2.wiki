@@ -1,4 +1,4 @@
-**# Introducción **
+# ** Introducción **
 Para este proyecto se nos pide desarrollar un nuevo producto para la organización en la que 
 trabajo, y se nos dio la tarea de crear una aplicación de prueba para poder comprobar las capacidades del producto
 
